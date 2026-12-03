@@ -38,7 +38,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  
   <script src="products-data.js"></script>
 
   <style>
@@ -51,383 +50,69 @@
       backdrop-filter: blur(16px);
       border: 1px solid rgba(255, 255, 255, 0.1);
     }
-  
-    /* ========================================================
-       HEAVY BLAST VAULT DOOR STYLES (SIÊU MƯỢT 120FPS GPU)
-       ======================================================== */
-    .gpu-layer {
-      transform: translate3d(0, 0, 0);
-      will-change: transform;
-      backface-visibility: hidden;
-    }
-    .vault-hazard-tape {
-      background: repeating-linear-gradient(-45deg, #f59e0b 0, #f59e0b 14px, #18181b 14px, #18181b 28px);
-    }
-    .vault-steel-slab {
-      background: linear-gradient(135deg, #222634 0%, #12141c 45%, #191d28 100%);
-      border-color: #334155;
-    }
-    .vault-panel-inset {
-      background: radial-gradient(circle at 50% 50%, #1a1e28 0%, #0d0f15 100%);
-      border: 2px solid #2d3446;
-      box-shadow: inset 0 2px 8px rgba(0,0,0,0.8);
-    }
-    .vault-rivet {
-      width: 9px;
-      height: 9px;
-      border-radius: 9999px;
-      background: radial-gradient(circle at 35% 35%, #cbd5e1 0%, #64748b 45%, #0f172a 100%);
-      box-shadow: 1px 1px 2px rgba(0,0,0,0.8);
-    }
-    .vault-deadbolt {
-      background: linear-gradient(180deg, #94a3b8 0%, #ffffff 28%, #64748b 55%, #1e293b 100%);
-      box-shadow: 0 2px 6px rgba(0,0,0,0.6);
-      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-      transform: translate3d(0, 0, 0);
-      will-change: transform;
-    }
-    .vault-deadbolt-socket {
-      background: #07080c;
-      border: 2px solid #334155;
-      box-shadow: inset 0 2px 6px rgba(0,0,0,0.9);
-    }
-    .vault-girder {
-      background: linear-gradient(180deg, #333a4d 0%, #1a1e28 50%, #0f1219 100%);
-      border: 1px solid #3e475e;
-    }
-    .vault-spoke {
-      background: linear-gradient(90deg, #475569 0%, #f1f5f9 45%, #94a3b8 70%, #1e293b 100%);
-    }
-    .vault-hazard-tape {
-      background: repeating-linear-gradient(-45deg, #f59e0b 0, #f59e0b 14px, #18181b 14px, #18181b 28px);
-    }
-    .vault-steel-slab {
-      background: linear-gradient(135deg, #222634 0%, #12141c 45%, #191d28 100%);
-      box-shadow: inset 0 2px 4px rgba(255,255,255,0.15), inset 0 -4px 10px rgba(0,0,0,0.9), 0 10px 30px rgba(0,0,0,0.8);
-    }
-    .vault-panel-inset {
-      background: radial-gradient(circle at 50% 50%, #1a1e28 0%, #0d0f15 100%);
-      border: 2px solid #2d3446;
-      box-shadow: inset 0 4px 14px rgba(0,0,0,0.95), 0 2px 4px rgba(255,255,255,0.06);
-    }
-    .vault-rivet {
-      width: 9px;
-      height: 9px;
-      border-radius: 9999px;
-      background: radial-gradient(circle at 35% 35%, #cbd5e1 0%, #64748b 45%, #0f172a 100%);
-      box-shadow: 1px 1px 2px rgba(0,0,0,0.9), inset 1px 1px 1px rgba(255,255,255,0.8);
-    }
-    .vault-deadbolt {
-      background: linear-gradient(180deg, #94a3b8 0%, #ffffff 28%, #64748b 55%, #1e293b 100%);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.85), inset 0 2px 4px rgba(255,255,255,0.9);
-      transition: transform 0.45s cubic-bezier(0.77, 0, 0.175, 1);
-    }
-    .vault-deadbolt-socket {
-      background: radial-gradient(circle at 40% 40%, #07080c 0%, #020204 100%);
-      box-shadow: inset 0 3px 8px rgba(0,0,0,1), 0 1px 2px rgba(255,255,255,0.1);
-      border: 2px solid #334155;
-    }
-    .vault-girder {
-      background: linear-gradient(180deg, #333a4d 0%, #1a1e28 50%, #0f1219 100%);
-      box-shadow: 0 3px 6px rgba(0,0,0,0.8), inset 0 1px 2px rgba(255,255,255,0.2);
-      border: 1px solid #3e475e;
-    }
-    .vault-spoke {
-      background: linear-gradient(90deg, #475569 0%, #f1f5f9 45%, #94a3b8 70%, #1e293b 100%);
-      box-shadow: 0 2px 6px rgba(0,0,0,0.8);
-    }
-
   </style>
 </head>
 
 <body class="bg-background text-foreground font-sans min-h-screen antialiased selection:bg-brand-500 selection:text-white">
 
   <!-- ========================================================
-       AUTH GATE: CINEMATIC VAULT DOOR (CỬA HẦM BỌC THÉP & KHÓI)
+       AUTH GATE: ĐĂNG NHẬP TÀI KHOẢN QUẢN TRỊ VIÊN (SERVER AUTH)
        ======================================================== -->
-  
-  <!-- ========================================================
-       CINEMATIC VAULT DOOR (CỬA HẦM BỌC THÉP 3D & 4 CHỐT KHÓA KHỔNG LỒ)
-       ======================================================== -->
-  
-  <!-- ========================================================
-       CINEMATIC VAULT DOOR (SIÊU MƯỢT 120FPS GPU HARDWARE)
-       ======================================================== -->
-  <div id="authGate" class="fixed inset-0 z-[100]  overflow-hidden select-none font-sans">
-    
-    <!-- Solid Dark Backdrop (Không dùng backdrop-blur toàn màn hình để triệt tiêu 100% giật lag) -->
-    <div class="absolute inset-0 bg-[#07080c] z-0"></div>
-
-    <!-- Outer Heavy Concrete & Steel Bunker Frame (Top Bulkhead) -->
-    <div class="absolute inset-x-0 top-0 h-9 bg-neutral-950 border-b border-neutral-700 flex flex-col justify-between z-30 shadow-lg">
-      <div class="h-2 w-full vault-hazard-tape"></div>
-      <div class="px-4 pb-0.5 flex items-center justify-between text-[10px] font-mono font-black text-amber-400 tracking-wider">
-        <span>⚡ SECTOR 01: HEAVY BLAST BULKHEAD // CLASSIFIED ⚡</span>
-        <span class="hidden sm:inline">DUAL HYDRAULIC COMPRESSION // 5000 PSI MAX</span>
-        <span class="text-slate-400">STATUS: <span id="adminTopStatus" class="text-rose-400 font-bold">ARMED (LOCKED)</span></span>
-      </div>
-    </div>
-
-    <!-- Outer Heavy Concrete & Steel Bunker Frame (Bottom Bulkhead) -->
-    <div class="absolute inset-x-0 bottom-0 h-9 bg-neutral-950 border-t border-neutral-700 flex flex-col justify-between z-30 shadow-lg">
-      <div class="px-4 pt-0.5 flex items-center justify-between text-[10px] font-mono font-black text-amber-400 tracking-wider">
-        <span>▲ DANGER: HIGH PRESSURE PNEUMATICS // AUTOMATIC SEAL ▲</span>
-        <span class="hidden sm:inline">BLAST MITIGATION BARRIER // MIL-SPEC</span>
-        <span>BR-34 HARDWARE VAULT</span>
-      </div>
-      <div class="h-2 w-full vault-hazard-tape"></div>
-    </div>
-
-    <!-- LEFT BLAST DOOR PANEL (Cánh Trái GPU Layer) -->
-    <div id="adminDoorLeft" class="gpu-layer absolute inset-y-9 left-0 w-1/2 vault-steel-slab border-r-4 border-slate-700 shadow-2xl transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col justify-between p-3 sm:p-6 z-10 overflow-hidden">
+  <div id="authGate" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/90 backdrop-blur-md">
+    <div class="glass-card max-w-sm w-full p-6 sm:p-7 rounded-3xl shadow-2xl relative border border-white/15">
       
-      <!-- Top Armor Section -->
-      <div class="vault-panel-inset rounded-xl p-3 sm:p-4 relative">
-        <div class="absolute top-2 left-2 vault-rivet"></div>
-        <div class="absolute top-2 right-2 vault-rivet"></div>
-        <div class="absolute bottom-2 left-2 vault-rivet"></div>
-        <div class="absolute bottom-2 right-2 vault-rivet"></div>
-        
-        <div class="flex items-center gap-2 mb-1.5">
-          <div class="w-2.5 h-2.5 rounded-full bg-cyan-400"></div>
-          <span class="font-mono text-[10px] sm:text-xs text-cyan-300 font-black tracking-widest">ARMOR CLASS: TITANIUM-X // ZONE 01A</span>
+      <a href="index.html" class="inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-400 hover:text-white transition mb-4">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Về Cửa Hàng</span>
+      </a>
+
+      <!-- Loading State -->
+      <div id="gateLoading" class="hidden py-8 space-y-3 text-center">
+        <div class="w-12 h-12 rounded-2xl bg-brand-500/20 text-brand-400 grid place-items-center text-xl mx-auto animate-pulse">
+          <i class="fa-solid fa-shield-halved"></i>
         </div>
-        <div class="space-y-1 opacity-40">
-          <div class="h-1.5 w-3/4 bg-slate-500 rounded-full"></div>
-          <div class="h-1 w-1/2 bg-slate-600 rounded-full"></div>
-        </div>
+        <h3 class="text-sm font-black text-white">Đang xác thực phiên Admin...</h3>
+        <p id="gateLoadingStatus" class="text-xs text-slate-400">Vui lòng chờ trong giây lát</p>
       </div>
 
-      <!-- Center Heavy Cross-Girder & Hydraulic Graphics -->
-      <div class="my-auto py-2 relative flex items-center justify-around opacity-75">
-        <div class="w-1.5 h-32 bg-gradient-to-b from-slate-400 to-slate-800 rounded-full border border-slate-600"></div>
-        <div class="flex-1 px-4 space-y-2">
-          <div class="h-3.5 vault-girder rounded flex items-center justify-around px-2">
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
+      <!-- Login Form State -->
+      <div id="gateLoginRequired" class="space-y-4">
+        <div class="text-center space-y-1.5">
+          <div class="w-12 h-12 rounded-2xl bg-brand-500/20 border border-brand-500/30 text-brand-400 grid place-items-center text-xl mx-auto mb-2 shadow-lg shadow-brand-500/10">
+            <i class="fa-solid fa-user-shield"></i>
           </div>
-          <div class="font-mono text-[9px] text-slate-400 tracking-widest text-center">PRIMARY LOCK MECHANISM // HYDRAULIC DRIVE</div>
-          <div class="h-3.5 vault-girder rounded flex items-center justify-around px-2">
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-          </div>
+          <h1 class="text-lg font-black text-white">Đăng Nhập Quản Trị Viên</h1>
+          <p class="text-xs text-slate-400">Nhập tài khoản & mật khẩu Admin để quản lý giá và kho hàng</p>
         </div>
-        <div class="w-1.5 h-32 bg-gradient-to-b from-slate-400 to-slate-800 rounded-full border border-slate-600"></div>
-      </div>
 
-      <!-- Bottom Armor Section -->
-      <div class="vault-panel-inset rounded-xl p-3 relative flex items-center justify-between">
-        <div class="absolute top-1.5 left-1.5 vault-rivet"></div>
-        <div class="absolute top-1.5 right-1.5 vault-rivet"></div>
-        <div class="absolute bottom-1.5 left-1.5 vault-rivet"></div>
-        <div class="absolute bottom-1.5 right-1.5 vault-rivet"></div>
-        <div class="font-mono text-[9px] text-slate-400 pl-4">SERIAL: BR34-V9-HEAVY</div>
-        <div class="text-[9px] font-mono font-bold text-amber-400/80 pr-4">PNEUMATIC SEAL // 450 PSI</div>
-      </div>
+        <form onsubmit="handleGateLogin(event)" class="space-y-3.5 pt-2">
+          <div>
+            <label for="gateEmail" class="text-[11px] font-bold text-slate-300 block mb-1.5">Tài khoản / Email Quản Trị</label>
+            <input id="gateEmail" type="text" required autocomplete="username" placeholder="mt11022009mt@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900 border border-white/10 text-xs text-white focus:outline-none focus:border-brand-500 transition">
+          </div>
 
-      <!-- 4 MASSIVE CYLINDRICAL CHROME DEADBOLTS (EXTENDING ACROSS CENTER SEAM) -->
-      <div class="absolute right-0 top-0 bottom-0 w-28 pointer-events-none flex flex-col justify-around py-12 z-20">
-        <!-- Bolt 1 -->
-        <div class="relative flex items-center justify-end">
-          <div class="w-10 h-7 bg-neutral-900 border border-slate-600 rounded-l-md flex items-center justify-center">
-            <div class="w-1.5 h-4 bg-slate-600 rounded-full"></div>
-          </div>
-          <div id="adminDeadbolt1" class="vault-deadbolt w-16 h-6 rounded-r-md translate-x-8 flex items-center justify-end pr-1 border border-slate-300">
-            <div class="w-1 h-3.5 bg-slate-400/60 rounded-full"></div>
-          </div>
-        </div>
-        <!-- Bolt 2 -->
-        <div class="relative flex items-center justify-end">
-          <div class="w-10 h-7 bg-neutral-900 border border-slate-600 rounded-l-md flex items-center justify-center">
-            <div class="w-1.5 h-4 bg-slate-600 rounded-full"></div>
-          </div>
-          <div id="adminDeadbolt2" class="vault-deadbolt w-16 h-6 rounded-r-md translate-x-8 flex items-center justify-end pr-1 border border-slate-300">
-            <div class="w-1 h-3.5 bg-slate-400/60 rounded-full"></div>
-          </div>
-        </div>
-        <!-- Bolt 3 -->
-        <div class="relative flex items-center justify-end">
-          <div class="w-10 h-7 bg-neutral-900 border border-slate-600 rounded-l-md flex items-center justify-center">
-            <div class="w-1.5 h-4 bg-slate-600 rounded-full"></div>
-          </div>
-          <div id="adminDeadbolt3" class="vault-deadbolt w-16 h-6 rounded-r-md translate-x-8 flex items-center justify-end pr-1 border border-slate-300">
-            <div class="w-1 h-3.5 bg-slate-400/60 rounded-full"></div>
-          </div>
-        </div>
-        <!-- Bolt 4 -->
-        <div class="relative flex items-center justify-end">
-          <div class="w-10 h-7 bg-neutral-900 border border-slate-600 rounded-l-md flex items-center justify-center">
-            <div class="w-1.5 h-4 bg-slate-600 rounded-full"></div>
-          </div>
-          <div id="adminDeadbolt4" class="vault-deadbolt w-16 h-6 rounded-r-md translate-x-8 flex items-center justify-end pr-1 border border-slate-300">
-            <div class="w-1 h-3.5 bg-slate-400/60 rounded-full"></div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- RIGHT BLAST DOOR PANEL (Cánh Phải GPU Layer) -->
-    <div id="adminDoorRight" class="gpu-layer absolute inset-y-9 right-0 w-1/2 vault-steel-slab border-l-4 border-slate-700 shadow-2xl transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col justify-between p-3 sm:p-6 z-10 overflow-hidden text-right">
-      
-      <!-- Top Armor Section with Exit Button -->
-      <div class="vault-panel-inset rounded-xl p-3 sm:p-4 relative flex items-center justify-between">
-        <div class="absolute top-2 left-2 vault-rivet"></div>
-        <div class="absolute top-2 right-2 vault-rivet"></div>
-        <div class="absolute bottom-2 left-2 vault-rivet"></div>
-        <div class="absolute bottom-2 right-2 vault-rivet"></div>
-        
-        <div class="font-mono text-[10px] sm:text-xs text-slate-400 font-bold pl-4">SECTOR 01B // RIGHT WING</div>
-        <button type="button" onclick="window.location.href='index.html'" class="px-3 py-1.5 rounded-lg bg-neutral-900 hover:bg-rose-950 border border-amber-500/40 hover:border-rose-500 text-amber-300 hover:text-rose-400 text-xs font-bold transition flex items-center gap-1.5 shadow">
-          <i class="fa-solid fa-xmark"></i>
-          <span>Thoát</span>
-        </button>
-      </div>
-
-      <!-- Center Heavy Cross-Girder & Hydraulic Graphics -->
-      <div class="my-auto py-2 relative flex items-center justify-around opacity-75">
-        <div class="w-1.5 h-32 bg-gradient-to-b from-slate-400 to-slate-800 rounded-full border border-slate-600"></div>
-        <div class="flex-1 px-4 space-y-2">
-          <div class="h-3.5 vault-girder rounded flex items-center justify-around px-2">
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-          </div>
-          <div class="font-mono text-[9px] text-slate-400 tracking-widest text-center">EMERGENCY EXHAUST // VENTURI DUCT</div>
-          <div class="h-3.5 vault-girder rounded flex items-center justify-around px-2">
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-slate-400"></div>
-          </div>
-        </div>
-        <div class="w-1.5 h-32 bg-gradient-to-b from-slate-400 to-slate-800 rounded-full border border-slate-600"></div>
-      </div>
-
-      <!-- Bottom Armor Section -->
-      <div class="vault-panel-inset rounded-xl p-3 relative flex items-center justify-between">
-        <div class="absolute top-1.5 left-1.5 vault-rivet"></div>
-        <div class="absolute top-1.5 right-1.5 vault-rivet"></div>
-        <div class="absolute bottom-1.5 left-1.5 vault-rivet"></div>
-        <div class="absolute bottom-1.5 right-1.5 vault-rivet"></div>
-        <div class="text-[9px] font-mono font-bold text-amber-400/80 pl-4">LOCK BEARING: CHROME TITANIUM</div>
-        <div class="font-mono text-[9px] text-slate-400 pr-4">FAILSAFE: ENGAGED</div>
-      </div>
-
-      <!-- 4 DEADBOLT RECEPTOR SOCKETS WITH STATUS LEDS -->
-      <div class="absolute left-0 top-0 bottom-0 w-28 pointer-events-none flex flex-col justify-around py-12 z-20">
-        <!-- Socket 1 -->
-        <div class="flex items-center gap-2 pl-2">
-          <div class="vault-deadbolt-socket w-11 h-8 rounded-r-lg flex items-center justify-center">
-            <div class="w-4 h-5 rounded-sm bg-black border border-slate-700"></div>
-          </div>
-          <div id="adminSocketLed1" class="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_6px_#f43f5e]"></div>
-        </div>
-        <!-- Socket 2 -->
-        <div class="flex items-center gap-2 pl-2">
-          <div class="vault-deadbolt-socket w-11 h-8 rounded-r-lg flex items-center justify-center">
-            <div class="w-4 h-5 rounded-sm bg-black border border-slate-700"></div>
-          </div>
-          <div id="adminSocketLed2" class="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_6px_#f43f5e]"></div>
-        </div>
-        <!-- Socket 3 -->
-        <div class="flex items-center gap-2 pl-2">
-          <div class="vault-deadbolt-socket w-11 h-8 rounded-r-lg flex items-center justify-center">
-            <div class="w-4 h-5 rounded-sm bg-black border border-slate-700"></div>
-          </div>
-          <div id="adminSocketLed3" class="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_6px_#f43f5e]"></div>
-        </div>
-        <!-- Socket 4 -->
-        <div class="flex items-center gap-2 pl-2">
-          <div class="vault-deadbolt-socket w-11 h-8 rounded-r-lg flex items-center justify-center">
-            <div class="w-4 h-5 rounded-sm bg-black border border-slate-700"></div>
-          </div>
-          <div id="adminSocketLed4" class="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_6px_#f43f5e]"></div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Vertical Center Neon Seam -->
-    <div id="adminLightSeam" class="absolute top-9 bottom-9 left-1/2 -translate-x-1/2 w-1 bg-cyan-400 shadow-[0_0_20px_#22d3ee] z-20 transition-opacity duration-300"></div>
-
-    <!-- Canvas for Billowing Smoke & Steam -->
-    <canvas id="adminSteamCanvas" class="absolute inset-0 pointer-events-none z-30"></canvas>
-
-    <!-- CENTER VAULT WHEEL & TERMINAL MECHANISM -->
-    <div id="adminCenterCore" class="gpu-layer absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-40 flex flex-col items-center justify-center p-4 text-center max-w-sm sm:max-w-md w-full transition-all duration-500">
-      
-      <!-- 4-Spoke Heavy Vault Handwheel -->
-      <div class="relative w-44 h-44 sm:w-52 sm:h-52 grid place-items-center mb-5">
-        
-        <!-- Outer Gear Ring -->
-        <div class="absolute inset-0 rounded-full border-2 border-dashed border-slate-600/60"></div>
-        <div class="absolute -inset-1.5 rounded-full border border-cyan-500/30"></div>
-
-        <!-- The 4-Spoke Turning Wheel (rotates on unlock) -->
-        <div id="adminMainWheel" class="gpu-layer absolute inset-2 rounded-full bg-neutral-950 border-4 border-slate-500 shadow-xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex items-center justify-center">
-          
-          <!-- Spoke 1 (Vertical) -->
-          <div class="absolute inset-y-0 w-2.5 vault-spoke rounded-full"></div>
-          <!-- Spoke 2 (Horizontal) -->
-          <div class="absolute inset-x-0 h-2.5 vault-spoke rounded-full"></div>
-          
-          <!-- 4 Turning Grip Knobs on Perimeter -->
-          <div class="absolute top-1 w-3.5 h-3.5 rounded-full bg-slate-300 border border-slate-600"></div>
-          <div class="absolute bottom-1 w-3.5 h-3.5 rounded-full bg-slate-300 border border-slate-600"></div>
-          <div class="absolute left-1 w-3.5 h-3.5 rounded-full bg-slate-300 border border-slate-600"></div>
-          <div class="absolute right-1 w-3.5 h-3.5 rounded-full bg-slate-300 border border-slate-600"></div>
-
-          <!-- Central Hub: Analog Pressure Gauge -->
-          <div class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-neutral-900 border-2 border-slate-400 flex flex-col items-center justify-center p-1.5 z-10 shadow-inner">
-            <!-- Gauge Dial Face -->
-            <div class="relative w-full h-full rounded-full bg-[#0a0d14] border border-slate-700 flex flex-col items-center justify-between py-1 overflow-hidden">
-              <div class="text-[8px] font-mono text-cyan-400 font-black tracking-tighter">PNEUMATIC</div>
-              
-              <!-- Dial Tick Marks & Red Zone -->
-              <div class="absolute inset-1 rounded-full border border-dashed border-slate-600/40 pointer-events-none"></div>
-              
-              <!-- Rotating Gauge Needle -->
-              <div id="adminGaugeNeedle" class="gpu-layer absolute w-1 h-9 bg-rose-500 rounded-t-full origin-bottom top-1 left-1/2 -translate-x-1/2 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]" style="transform: rotate(85deg);"></div>
-              
-              <!-- Needle Pivot Cap -->
-              <div class="absolute w-3 h-3 rounded-full bg-slate-300 border border-slate-700 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-              
-              <div class="text-[9px] font-mono text-slate-400 font-bold z-10">
-                <span id="adminPsiText" class="text-rose-400 font-black">450</span> <span class="text-[7px]">PSI</span>
-              </div>
+          <div>
+            <label for="gatePass" class="text-[11px] font-bold text-slate-300 block mb-1.5">Mật khẩu Bảo Mật</label>
+            <div class="relative">
+              <input id="gatePass" type="password" required autocomplete="current-password" placeholder="Nhập mật khẩu admin..." class="w-full pl-3.5 pr-10 py-2.5 rounded-xl bg-neutral-900 border border-white/10 text-xs text-white focus:outline-none focus:border-brand-500 transition">
+              <button type="button" onclick="togglePasswordVisibility()" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-xs" title="Hiện / ẩn mật khẩu">
+                <i id="gatePassEye" class="fa-solid fa-eye"></i>
+              </button>
             </div>
           </div>
 
-        </div>
+          <p id="gateLoginError" class="hidden text-xs text-rose-400 font-semibold p-2.5 rounded-xl bg-rose-950/50 border border-rose-900/60"></p>
 
+          <button id="gateLoginBtn" type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-brand-500 to-rose-600 hover:from-brand-600 hover:to-rose-700 text-white font-bold text-xs transition shadow-lg shadow-brand-500/25 flex items-center justify-center gap-2">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Xác Thực & Đăng Nhập</span>
+          </button>
+        </form>
       </div>
 
-      <!-- Terminal Badges & Texts -->
-      <div class="space-y-1.5 mb-5 w-full">
-        <div id="adminBadge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-[10px] font-mono font-black bg-rose-950/80 text-rose-300 border border-rose-500/50 shadow-sm">
-          <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
-          <span id="adminBadgeText">KHÓA AN TOÀN ĐANG ĐÓNG CHẶT // ARMED</span>
-        </div>
-        <h2 id="adminStatusTitle" class="text-lg sm:text-2xl font-black text-white tracking-wider">CỬA HẦM BẢO MẬT BR-34</h2>
-        <p id="adminStatusDesc" class="text-xs text-slate-400 max-w-xs mx-auto">Vui lòng tra Chìa Khóa USB Dongle để xả 450 PSI khí nén và rút 4 chốt khóa</p>
-      </div>
-
-      <!-- Action Button -->
-      <button id="adminActionBtn" type="button" onclick="triggerUsbAuth()" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-neutral-950 font-black text-sm tracking-wide transition-all shadow-xl shadow-amber-500/20 active:scale-95 flex items-center justify-center gap-3 group border border-amber-300/40">
-        <i class="fa-solid fa-key group-hover:rotate-12 transition text-base"></i>
-        <span>TRA CHÌA KHÓA USB ĐỂ MỞ CỬA</span>
-      </button>
-
-      <input type="file" id="usbFileInput" accept=".br34,.key,.bin,*" class="hidden" onchange="handleUsbFileSelected(event)">
-
-      <div class="text-[10px] text-slate-500 font-mono mt-2.5">XÁC THỰC PHẦN CỨNG: BR34_SECURITY_KEY.br34</div>
-      <p id="adminLoginError" class="hidden text-xs text-rose-400 font-semibold p-3 rounded-xl bg-rose-950/60 border border-rose-900/60 mt-3"></p>
     </div>
-
   </div>
-  
+
   <!-- ========================================================
        CHÍNH: BẢNG ĐIỀU KHIỂN BẢNG GIÁ & KHO HÀNG
        ======================================================== -->
@@ -463,6 +148,23 @@
         </button>
       </div>
     </header>
+
+    <!-- Sync Status Banner -->
+    <div id="syncStatusBanner" class="glass-card rounded-2xl px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-white/10 text-xs">
+      <div class="flex items-start sm:items-center gap-2.5">
+        <span id="syncStatusDot" class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0 mt-1 sm:mt-0 animate-pulse"></span>
+        <div>
+          <div id="syncStatusTitle" class="font-bold text-white">Đang kiểm tra trạng thái đồng bộ giá...</div>
+          <div id="syncStatusDesc" class="text-[11px] text-slate-400">Tồn kho Bot tự cập nhật từ /api/stock mỗi 60 giây.</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button onclick="exportPricingConfigFile()" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white font-bold text-[11px] transition flex items-center gap-1.5" title="Tải file cấu hình giá pricing-config.json">
+          <i class="fa-solid fa-download"></i>
+          <span>Xuất pricing-config.json</span>
+        </button>
+      </div>
+    </div>
 
     <!-- Section 1: Global Profit Margin Settings -->
     <section class="glass-card rounded-2xl p-6 space-y-4">
@@ -503,10 +205,10 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-white/10">
         <div class="flex items-center gap-2">
           <i class="fa-solid fa-tags text-brand-400"></i>
-          <h2 class="text-sm font-bold text-white uppercase tracking-wider">Danh Sách Bảng Giá & Tồn Kho (250+ Món)</h2>
+          <h2 class="text-sm font-bold text-white uppercase tracking-wider">Danh Sách Bảng Giá & Tồn Kho (<span id="adminTotalCountBadge">...</span> Món)</h2>
         </div>
         <div class="flex items-center gap-2">
-          <button onclick="syncAdminLiveStock()" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white font-bold text-xs transition flex items-center gap-1.5">
+          <button onclick="syncAdminLiveStock(false)" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white font-bold text-xs transition flex items-center gap-1.5">
             <i id="syncStockIcon" class="fa-solid fa-arrows-rotate text-xs"></i>
             <span>Đồng bộ tồn kho Bot</span>
           </button>
@@ -531,6 +233,7 @@
           <option value="design">Đồ Họa (Canva, CapCut)</option>
           <option value="license">Office & VPN</option>
           <option value="resource">Tài Nguyên MMO</option>
+          <option value="other">Dịch Vụ Khác</option>
           <option value="instock">Chỉ sản phẩm còn hàng</option>
         </select>
       </div>
@@ -578,14 +281,6 @@
 
     function $(id) { return document.getElementById(id); }
 
-    async function sha256(message) {
-      const msgBuffer = new TextEncoder().encode(message);
-      const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
-      const hashArray = Array.from(new Uint8Array(hashBuffer));
-      return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
-    }
-
-
     function showToast(msg, type = "success") {
       const t = $("toast");
       const icon = $("toastIcon");
@@ -595,375 +290,185 @@
       if (icon) {
         icon.className = type === "error"
           ? "fa-solid fa-circle-xmark text-rose-400 text-base"
-          : "fa-solid fa-circle-check text-emerald-400 text-base";
+          : (type === "info" ? "fa-solid fa-circle-info text-amber-400 text-base" : "fa-solid fa-circle-check text-emerald-400 text-base");
       }
       t.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
       setTimeout(() => {
         t.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
-      }, 3500);
+      }, 3800);
     }
 
-    // Kiểm tra đăng nhập tức thì (0ms, không lag, không treo)
-    
-    // ========================================================
-    // USB HARDWARE SECURITY KEY AUTHENTICATION
-    // ========================================================
-    
-    // 1. Âm thanh Cửa Thép Sập Xuống (Siêu nhẹ)
-    function playDoorSlamSound() {
+    function togglePasswordVisibility() {
+      const inp = $("gatePass");
+      const eye = $("gatePassEye");
+      if (!inp) return;
+      const isPass = inp.type === "password";
+      inp.type = isPass ? "text" : "password";
+      if (eye) eye.className = isPass ? "fa-solid fa-eye-slash" : "fa-solid fa-eye";
+    }
+
+    function showLoginGate() {
+      const gate = $("authGate");
+      const dash = $("adminDashboard");
+      const loadingEl = $("gateLoading");
+      const loginEl = $("gateLoginRequired");
+      if (gate) gate.classList.remove("hidden");
+      if (dash) dash.classList.add("hidden");
+      if (loadingEl) loadingEl.classList.add("hidden");
+      if (loginEl) loginEl.classList.remove("hidden");
+    }
+
+    function parseTokenExp(token) {
       try {
-        const ctx = new (window.AudioContext || window.webkitAudioContext)();
-        const now = ctx.currentTime;
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = "sine";
-        osc.frequency.setValueAtTime(160, now);
-        osc.frequency.exponentialRampToValueAtTime(32, now + 0.35);
-        gain.gain.setValueAtTime(0.6, now);
-        gain.gain.exponentialRampToValueAtTime(0.01, now + 0.35);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start(now);
-        osc.stop(now + 0.35);
-
-        const osc2 = ctx.createOscillator();
-        const gain2 = ctx.createGain();
-        osc2.type = "triangle";
-        osc2.frequency.setValueAtTime(420, now);
-        osc2.frequency.exponentialRampToValueAtTime(80, now + 0.28);
-        gain2.gain.setValueAtTime(0.4, now);
-        gain2.gain.exponentialRampToValueAtTime(0.01, now + 0.28);
-        osc2.connect(gain2);
-        gain2.connect(ctx.destination);
-        osc2.start(now);
-        osc2.stop(now + 0.28);
-      } catch(e) {}
-    }
-
-    // 2. Âm thanh Rút 4 Chốt Khóa + Xả Khí Nén Áp Suất
-    function playVaultUnlockAndSteamSound() {
-      try {
-        const ctx = new (window.AudioContext || window.webkitAudioContext)();
-        const now = ctx.currentTime;
-
-        [0, 0.07, 0.14, 0.21].forEach((delay, idx) => {
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = "sawtooth";
-          osc.frequency.setValueAtTime(320 + idx * 110, now + delay);
-          gain.gain.setValueAtTime(0.4, now + delay);
-          gain.gain.exponentialRampToValueAtTime(0.01, now + delay + 0.06);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(now + delay);
-          osc.stop(now + delay + 0.06);
-        });
-
-        const bufferSize = Math.floor(ctx.sampleRate * 0.2);
-        const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
-        const data = buffer.getChannelData(0);
-        for (let i = 0; i < bufferSize; i++) {
-          data[i] = Math.random() * 2 - 1;
-        }
-        const noise = ctx.createBufferSource();
-        noise.buffer = buffer;
-        noise.loop = true;
-
-        const filter = ctx.createBiquadFilter();
-        filter.type = "bandpass";
-        filter.frequency.setValueAtTime(3600, now + 0.25);
-        filter.frequency.exponentialRampToValueAtTime(650, now + 1.8);
-        filter.Q.value = 1.6;
-
-        const noiseGain = ctx.createGain();
-        noiseGain.gain.setValueAtTime(0.01, now);
-        noiseGain.gain.linearRampToValueAtTime(0.55, now + 0.3);
-        noiseGain.gain.exponentialRampToValueAtTime(0.01, now + 1.9);
-
-        noise.connect(filter);
-        filter.connect(noiseGain);
-        noiseGain.connect(ctx.destination);
-        noise.start(now + 0.25);
-        noise.stop(now + 1.9);
-
-        const servo = ctx.createOscillator();
-        const servoGain = ctx.createGain();
-        servo.type = "triangle";
-        servo.frequency.setValueAtTime(75, now + 0.4);
-        servo.frequency.linearRampToValueAtTime(145, now + 1.3);
-        servoGain.gain.setValueAtTime(0.25, now + 0.4);
-        servoGain.gain.exponentialRampToValueAtTime(0.01, now + 1.4);
-        servo.connect(servoGain);
-        servoGain.connect(ctx.destination);
-        servo.start(now + 0.4);
-        servo.stop(now + 1.4);
-      } catch(e) {}
-    }
-
-    let _adminSmokeSprite = null;
-    function getAdminSmokeSprite() {
-      if (_adminSmokeSprite) return _adminSmokeSprite;
-      const off = document.createElement("canvas");
-      off.width = 64;
-      off.height = 64;
-      const octx = off.getContext("2d");
-      const g = octx.createRadialGradient(32, 32, 2, 32, 32, 32);
-      g.addColorStop(0, "rgba(255, 255, 255, 0.95)");
-      g.addColorStop(0.35, "rgba(215, 245, 255, 0.65)");
-      g.addColorStop(0.75, "rgba(180, 225, 245, 0.2)");
-      g.addColorStop(1, "rgba(180, 225, 245, 0)");
-      octx.fillStyle = g;
-      octx.beginPath();
-      octx.arc(32, 32, 32, 0, Math.PI * 2);
-      octx.fill();
-      _adminSmokeSprite = off;
-      return _adminSmokeSprite;
-    }
-
-    function startSteamSmokeEffectAdmin() {
-      const canvas = document.getElementById("adminSteamCanvas");
-      if (!canvas) return;
-      canvas.width = Math.min(window.innerWidth, 1920);
-      canvas.height = Math.min(window.innerHeight, 1080);
-      const ctx = canvas.getContext("2d");
-      const sprite = getAdminSmokeSprite();
-
-      const particles = [];
-      const centerX = canvas.width / 2;
-      const centerY = canvas.height / 2;
-
-      const boltYPositions = [0.22, 0.40, 0.60, 0.78];
-      boltYPositions.forEach(ratio => {
-        const y = canvas.height * ratio;
-        for (let i = 0; i < 4; i++) {
-          particles.push({
-            x: centerX,
-            y: y + (Math.random() - 0.5) * 10,
-            vx: (Math.random() > 0.5 ? 1 : -1) * (Math.random() * 14 + 10),
-            vy: (Math.random() - 0.5) * 3,
-            size: Math.random() * 20 + 20,
-            growth: Math.random() * 2.0 + 1.2,
-            alpha: Math.random() * 0.5 + 0.4,
-            decay: Math.random() * 0.016 + 0.012
-          });
-        }
-      });
-
-      for (let i = 0; i < 18; i++) {
-        particles.push({
-          x: centerX + (Math.random() - 0.5) * 16,
-          y: centerY + (Math.random() - 0.5) * (canvas.height * 0.8),
-          vx: (Math.random() - 0.5) * 8,
-          vy: (Math.random() - 0.5) * 6 - 2.5,
-          size: Math.random() * 50 + 35,
-          growth: Math.random() * 2.5 + 1.8,
-          alpha: Math.random() * 0.55 + 0.35,
-          decay: Math.random() * 0.012 + 0.008
-        });
-      }
-
-      function render() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        let active = 0;
-
-        for (let i = 0; i < particles.length; i++) {
-          const p = particles[i];
-          if (p.alpha > 0.01) {
-            active++;
-            p.x += p.vx;
-            p.y += p.vy;
-            p.vx *= 0.94;
-            p.vy *= 0.94;
-            p.size += p.growth;
-            p.alpha -= p.decay;
-
-            ctx.globalAlpha = Math.max(0, p.alpha);
-            ctx.drawImage(sprite, p.x - p.size, p.y - p.size, p.size * 2, p.size * 2);
-          }
-        }
-
-        if (active > 0) {
-          requestAnimationFrame(render);
-        } else {
-          ctx.clearRect(0, 0, canvas.width, canvas.height);
-          ctx.globalAlpha = 1.0;
-        }
-      }
-      render();
-    }
-
-    function triggerUsbAuth() {
-      const errEl = $("adminLoginError") || $("gateLoginError");
-      if (errEl) errEl.classList.add("hidden");
-      const input = $("usbFileInput");
-      if (input) {
-        input.value = "";
-        input.click();
+        if (!token || !token.includes(".")) return 0;
+        const body = token.split(".")[0];
+        const b64 = body.replace(/-/g, "+").replace(/_/g, "/");
+        const parsed = JSON.parse(atob(b64));
+        return Number(parsed.exp || 0);
+      } catch (e) {
+        return 0;
       }
     }
 
-    function handleUsbFileSelected(e) {
-      const file = e.target.files && e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function(evt) {
-        processUsbKeyData(evt.target.result);
-      };
-      reader.readAsText(file);
-    }
-
-    function processUsbKeyData(rawText) {
-      const errEl = $("adminLoginError") || $("gateLoginError");
+    async function checkAuth() {
       try {
-        const data = JSON.parse(rawText);
-        const expectedSig = "2ccf7aba09586e1229106a49b20afb691a967f59f905e5deb9698ed853bdfabf";
-        const isMatched = data && data.keyId === "BR34-USB-KEY-2026-X99" && (data.signature === expectedSig || (data.rawToken && data.rawToken.includes("BR34_HARDWARE_TOKEN_SECURE_VAULT")));
-
-        if (isMatched) {
-          const title = $("adminStatusTitle");
-          const desc = $("adminStatusDesc");
-          const btn = $("adminActionBtn");
-          const badge = $("adminBadge");
-          const badgeText = $("adminBadgeText");
-          const wheel = $("adminMainWheel");
-          const needle = $("adminGaugeNeedle");
-          const psiText = $("adminPsiText");
-          const topStatus = $("adminTopStatus");
-
-          if (title) title.textContent = "CHỐT KHÓA ĐANG RÚT // XẢ KHÍ 450 PSI";
-          if (desc) desc.textContent = "Chữ ký hợp lệ — 4 Chốt thép đang thụt lùi, áp suất xả về 0...";
-          if (btn) {
-            btn.disabled = true;
-            btn.innerHTML = '<i class="fa-solid fa-spinner animate-spin"></i><span>ĐANG MỞ KHÓA CỬA HẦM...</span>';
-            btn.className = "w-full py-3.5 px-6 rounded-2xl bg-emerald-500 text-neutral-950 font-black text-sm tracking-wide shadow-xl shadow-emerald-500/40 flex items-center justify-center gap-3";
-          }
-          if (badge) {
-            badge.className = "inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-[10px] font-mono font-black bg-emerald-500/20 text-emerald-400 border border-emerald-500/40";
-          }
-          if (badgeText) {
-            badgeText.innerHTML = '<span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span><span>XÁC THỰC THÀNH CÔNG (ACCESS GRANTED)</span>';
-          }
-          if (topStatus) {
-            topStatus.textContent = "DISENGAGED (UNLOCKED)";
-            topStatus.className = "text-emerald-400 font-bold";
-          }
-
-          if (wheel) wheel.style.transform = "rotate(360deg)";
-          if (needle) needle.style.transform = "rotate(-85deg)";
-          if (psiText) {
-            setTimeout(() => { psiText.textContent = "0"; }, 250);
-          }
-
-          setTimeout(() => {
-            ['adminDeadbolt1', 'adminDeadbolt2', 'adminDeadbolt3', 'adminDeadbolt4'].forEach(id => {
-              const el = $(id);
-              if (el) el.style.transform = "translateX(-52px)";
-            });
-
-            ['adminSocketLed1', 'adminSocketLed2', 'adminSocketLed3', 'adminSocketLed4'].forEach(id => {
-              const el = $(id);
-              if (el) el.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]";
-            });
-          }, 120);
-
-          playVaultUnlockAndSteamSound();
-          startSteamSmokeEffectAdmin();
-
-          const userObj = {
-            email: data.owner || "mt11022009mt@gmail.com",
-            role: "admin",
-            authMethod: "USB_HARDWARE_DONGLE",
-            keyId: data.keyId,
-            token: "br34_hardware_key_authenticated",
-            loggedAt: new Date().toISOString()
-          };
-          localStorage.setItem("br34_admin_logged", JSON.stringify(userObj));
-          currentAdmin = userObj;
-
-          setTimeout(() => {
-            const left = $("adminDoorLeft");
-            const right = $("adminDoorRight");
-            const core = $("adminCenterCore");
-            const seam = $("adminLightSeam");
-
-            if (left) left.style.transform = "translateX(-100%)";
-            if (right) right.style.transform = "translateX(100%)";
-            if (seam) seam.style.opacity = "0";
-            if (core) {
-              core.style.opacity = "0";
-              core.style.transform = "translate(-50%, -50%) scale(0.9)";
-            }
-
-            const dash = $("adminDashboard");
-            if (dash) dash.classList.remove("hidden");
-            const emailEl = $("adminEmailText");
-            if (emailEl) emailEl.innerHTML = '<i class="fa-solid fa-key text-cyan-400 mr-1"></i> ' + (currentAdmin.email || "Admin") + ' (USB)';
-            initAdminView();
-          }, 450);
-
-          setTimeout(() => {
-            const gate = $("authGate");
-            if (gate) gate.classList.add("hidden");
-          }, 1200);
-
+        const rawAuth = localStorage.getItem("br34_admin_logged");
+        if (!rawAuth) {
+          showLoginGate();
+          return;
+        }
+        const parsed = JSON.parse(rawAuth);
+        // Chỉ chấp nhận phiên có token hợp lệ từ Server
+        if (!parsed || !parsed.token) {
+          localStorage.removeItem("br34_admin_logged");
+          showLoginGate();
           return;
         }
 
-        throw new Error("Khóa USB không hợp lệ hoặc sai chữ ký số!");
-      } catch (err) {
-        if (errEl) {
-          errEl.textContent = err.message || "Không thể đọc dữ liệu từ Khóa USB!";
-          errEl.classList.remove("hidden");
+        const exp = parseTokenExp(parsed.token);
+        if (!exp || exp < Date.now()) {
+          localStorage.removeItem("br34_admin_logged");
+          showLoginGate();
+          return;
         }
-        showToast("Lỗi: Không tìm thấy chữ ký số hợp lệ trong USB!", "error");
-      }
-    }
 
-    function checkAuth() {
-      try {
-        const localAuth = localStorage.getItem("br34_admin_logged");
-        if (localAuth) {
-          const parsed = JSON.parse(localAuth);
-          if (parsed && (parsed.email || parsed.token)) {
-            currentAdmin = parsed;
-            const emailEl = $("adminEmailText");
-            if (emailEl) {
-              emailEl.innerHTML = currentAdmin.authMethod === 'USB_HARDWARE_DONGLE'
-                ? '<i class="fa-solid fa-key text-cyan-400 mr-1"></i> ' + (currentAdmin.email || "Admin") + ' (USB)'
-                : '<i class="fa-solid fa-user-shield text-brand-400 mr-1"></i> ' + (currentAdmin.email || "Admin");
-            }
-            initAdminView();
-            return;
+        // Hiện dashboard nhanh nếu token còn hạn, đồng thời verify ngầm với Server
+        currentAdmin = parsed;
+        const emailEl = $("adminEmailText");
+        if (emailEl) emailEl.textContent = currentAdmin.email || "Admin";
+        initAdminView();
+
+        try {
+          const ctrl = new AbortController();
+          const timer = setTimeout(() => ctrl.abort(), 4000);
+          const verifyRes = await fetch("/api/admin-auth", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ action: "verify", token: parsed.token }),
+            signal: ctrl.signal
+          });
+          clearTimeout(timer);
+          if (verifyRes.status === 401) {
+            localStorage.removeItem("br34_admin_logged");
+            currentAdmin = null;
+            showLoginGate();
+            showToast("Phiên đăng nhập đã hết hạn, vui lòng đăng nhập lại.", "error");
           }
+        } catch (netErr) {
+          console.warn("Verify offline skip:", netErr.message);
         }
+        return;
       } catch (err) {
         console.warn("checkAuth error:", err);
       }
+      showLoginGate();
+    }
 
-      // Chưa đăng nhập -> Hiện cổng đăng nhập AuthGate, ẩn dashboard
-      const gate = $("authGate");
-      if (gate) gate.classList.remove("hidden");
-      const dash = $("adminDashboard");
-      if (dash) dash.classList.add("hidden");
-      const loadingEl = $("gateLoading");
-      if (loadingEl) loadingEl.classList.add("hidden");
-      const loginEl = $("gateLoginRequired");
-      if (loginEl) loginEl.classList.remove("hidden");
+    async function handleGateLogin(e) {
+      e.preventDefault();
+      const email = ($("gateEmail")?.value || "").trim();
+      const password = ($("gatePass")?.value || "").trim();
+      const btn = $("gateLoginBtn");
+      const errEl = $("gateLoginError");
+
+      if (!email || !password) {
+        errEl.textContent = "Vui lòng nhập đầy đủ Tài khoản / Email và Mật khẩu!";
+        errEl.classList.remove("hidden");
+        return;
+      }
+
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa-solid fa-spinner animate-spin"></i><span>Đang xác thực máy chủ...</span>';
+      errEl.classList.add("hidden");
+
+      try {
+        const res = await fetch("/api/admin-auth", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password })
+        });
+        const json = await res.json();
+
+        if (!res.ok || !json.success || !json.token) {
+          throw new Error(json.error || "Tài khoản hoặc Mật khẩu Quản trị không chính xác!");
+        }
+
+        const userObj = {
+          email: json.email || email,
+          role: "admin",
+          authMethod: "PASSWORD",
+          token: json.token,
+          loggedAt: new Date().toISOString()
+        };
+        localStorage.setItem("br34_admin_logged", JSON.stringify(userObj));
+        currentAdmin = userObj;
+
+        const emailEl = $("adminEmailText");
+        if (emailEl) emailEl.textContent = currentAdmin.email;
+        $("gatePass").value = "";
+
+        initAdminView();
+        showToast("Đăng nhập Quản Trị Viên thành công!", "success");
+      } catch (err) {
+        errEl.textContent = err.message || "Không thể kết nối máy chủ xác thực!";
+        errEl.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-right-to-bracket"></i><span>Xác Thực & Đăng Nhập</span>';
+      }
     }
 
     function handleLogout() {
       localStorage.removeItem("br34_admin_logged");
-      location.reload();
+      currentAdmin = null;
+      showLoginGate();
+      showToast("Đã đăng xuất khỏi Admin!", "info");
     }
 
-    function initAdminView() {
-      const gate = $("authGate");
-      if (gate) gate.classList.add("hidden");
-      const dash = $("adminDashboard");
-      if (dash) dash.classList.remove("hidden");
+    function updateSyncBanner(cloudStatus, botSynced) {
+      const dot = $("syncStatusDot");
+      const title = $("syncStatusTitle");
+      const desc = $("syncStatusDesc");
+      if (!dot || !title || !desc) return;
 
+      const count = adminProductsCache.length;
+      const syncTimeText = cloudStatus && cloudStatus.lastStockSyncAt
+        ? new Date(cloudStatus.lastStockSyncAt).toLocaleTimeString("vi-VN")
+        : "vừa xong";
+
+      if (cloudStatus && cloudStatus.cloudWritable) {
+        dot.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0 mt-1 sm:mt-0 animate-pulse";
+        title.innerHTML = `<span class="text-emerald-400">Đồng bộ Toàn Cầu Bật (Cloud Sync ON)</span> • Kho Bot: ${count} món`;
+        desc.textContent = `Cập nhật từ Bot lúc ${syncTimeText}. Mọi giá bạn lưu tại đây tự động áp dụng lên Web cho toàn bộ khách hàng.`;
+      } else {
+        dot.className = "w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0 mt-1 sm:mt-0";
+        title.innerHTML = `<span class="text-amber-300">Lưu Cục Bộ Trình Duyệt (LocalStorage Only)</span> • Kho Bot: ${count} món`;
+        desc.textContent = `Bot vẫn tự đồng bộ (${syncTimeText}), nhưng giá sửa ở đây mới hiện trên máy này. Để đồng bộ cho máy khách khác, hãy gắn GITHUB_TOKEN trên Vercel hoặc xuất pricing-config.json.`;
+      }
+    }
+
+    function syncFormInputsFromSettings() {
       if (typeof BR34_PRODUCT_SERVICE === 'undefined') return;
-
       const settings = BR34_PRODUCT_SERVICE.getSettings();
       const marginTypeSelect = $("adminMarginType");
       const marginValInput = $("adminMarginValue");
@@ -976,23 +481,44 @@
         };
       }
       if (marginValInput) {
-        marginValInput.value = settings.marginValue || 15000;
+        marginValInput.value = settings.marginValue !== undefined && settings.marginValue !== null
+          ? settings.marginValue
+          : 15000;
       }
       if (unitSpan) {
         unitSpan.textContent = settings.marginType === 'percent' ? '%' : 'VNĐ';
       }
-
-      adminProductsCache = BR34_PRODUCT_SERVICE.getProducts();
       adminCurrentCustomPrices = BR34_PRODUCT_SERVICE.getCustomPrices() || {};
+    }
+
+    async function initAdminView() {
+      const gate = $("authGate");
+      if (gate) gate.classList.add("hidden");
+      const dash = $("adminDashboard");
+      if (dash) dash.classList.remove("hidden");
+
+      if (typeof BR34_PRODUCT_SERVICE === 'undefined') return;
+
+      syncFormInputsFromSettings();
+      adminProductsCache = BR34_PRODUCT_SERVICE.getProducts();
       renderAdminProductsTable();
+      updateSyncBanner(BR34_PRODUCT_SERVICE.getCloudStatus(), false);
+
+      // Tự động kéo tồn kho Bot + cấu hình giá Cloud mới nhất khi mở Admin
+      await BR34_PRODUCT_SERVICE.fetchPricingConfig(true);
+      syncFormInputsFromSettings();
+      await syncAdminLiveStock(true);
     }
 
     function renderAdminProductsTable() {
       const tbody = $("adminProductsTableBody");
       const countEl = $("adminProductsCount");
+      const totalBadge = $("adminTotalCountBadge");
       const searchVal = ($("adminProductSearch")?.value || '').trim().toLowerCase();
       const catVal = $("adminCategoryFilter")?.value || 'all';
       if (!tbody) return;
+
+      if (totalBadge) totalBadge.textContent = String(adminProductsCache.length);
 
       const filtered = adminProductsCache.filter(p => {
         if (catVal !== 'all') {
@@ -1021,7 +547,7 @@
       tbody.innerHTML = filtered.map(p => {
         const basePrice = Number(p.basePrice) || 0;
         const currentSellingPrice = BR34_PRODUCT_SERVICE.calculatePrice(p);
-        const hasCustom = adminCurrentCustomPrices && adminCurrentCustomPrices[p.id] !== undefined;
+        const hasCustom = adminCurrentCustomPrices && adminCurrentCustomPrices[p.id] !== undefined && adminCurrentCustomPrices[p.id] !== '';
         const customVal = hasCustom ? adminCurrentCustomPrices[p.id] : '';
 
         const stockBadge = p.inStock
@@ -1059,16 +585,37 @@
       }).join('');
     }
 
-    function saveAdminGlobalMargin() {
-      const type = $("adminMarginType")?.value || 'fixed';
-      const val = Number($("adminMarginValue")?.value) || 0;
-      const settings = { marginType: type, marginValue: val };
-      localStorage.setItem("br34_pricing_settings", JSON.stringify(settings));
-      showToast("Đã lưu quy tắc lợi nhuận toàn sàn thành công!", "success");
-      renderAdminProductsTable();
+    function getCurrentFormSettings() {
+      const type = $("adminMarginType")?.value === "percent" ? "percent" : "fixed";
+      const raw = $("adminMarginValue")?.value;
+      const val = raw !== undefined && raw !== "" ? Math.max(0, Number(raw) || 0) : 15000;
+      return { marginType: type, marginValue: val };
     }
 
-    function saveSingleCustomPrice(productId) {
+    async function persistPricingChanges(successLocalMsg) {
+      const settings = getCurrentFormSettings();
+      const res = await BR34_PRODUCT_SERVICE.savePricingConfig(
+        settings,
+        adminCurrentCustomPrices,
+        currentAdmin ? currentAdmin.token : null
+      );
+      renderAdminProductsTable();
+      updateSyncBanner(BR34_PRODUCT_SERVICE.getCloudStatus(), true);
+
+      if (res && res.persistedToCloud) {
+        showToast(successLocalMsg + " & đã đồng bộ lên Web cho mọi khách hàng!", "success");
+      } else if (res && res.error) {
+        showToast("Đã lưu cục bộ, nhưng lỗi Cloud Sync: " + res.error, "error");
+      } else {
+        showToast(successLocalMsg + " (lưu trên trình duyệt này; chưa bật Cloud Token cho máy khác).", "info");
+      }
+    }
+
+    async function saveAdminGlobalMargin() {
+      await persistPricingChanges("Đã lưu quy tắc lợi nhuận toàn sàn");
+    }
+
+    async function saveSingleCustomPrice(productId) {
       const inp = $(`inputPrice-${productId}`);
       if (!inp) return;
       const val = inp.value.trim();
@@ -1076,14 +623,17 @@
       if (val === '') {
         delete adminCurrentCustomPrices[productId];
       } else {
-        adminCurrentCustomPrices[productId] = Number(val);
+        const num = Number(val);
+        if (!Number.isFinite(num) || num < 0) {
+          showToast("Giá nhập không hợp lệ!", "error");
+          return;
+        }
+        adminCurrentCustomPrices[productId] = num;
       }
-      localStorage.setItem("br34_custom_prices", JSON.stringify(adminCurrentCustomPrices));
-      showToast("Đã lưu giá cho sản phẩm!", "success");
-      renderAdminProductsTable();
+      await persistPricingChanges("Đã lưu giá riêng cho sản phẩm");
     }
 
-    function saveAllAdminCustomPrices() {
+    async function saveAllAdminCustomPrices() {
       adminProductsCache.forEach(p => {
         const inp = $(`inputPrice-${p.id}`);
         if (inp) {
@@ -1091,25 +641,47 @@
           if (val === '') {
             delete adminCurrentCustomPrices[p.id];
           } else {
-            adminCurrentCustomPrices[p.id] = Number(val);
+            const num = Number(val);
+            if (Number.isFinite(num) && num >= 0) {
+              adminCurrentCustomPrices[p.id] = num;
+            }
           }
         }
       });
-      localStorage.setItem("br34_custom_prices", JSON.stringify(adminCurrentCurrentPrices = adminCurrentCustomPrices));
-      showToast("Đã cập nhật toàn bộ bảng giá thành công!", "success");
-      renderAdminProductsTable();
+      await persistPricingChanges("Đã lưu toàn bộ bảng giá đã sửa");
     }
 
-    async function syncAdminLiveStock() {
+    async function syncAdminLiveStock(quiet = false) {
       const icon = $("syncStockIcon");
       if (icon) icon.classList.add("animate-spin");
       if (typeof BR34_PRODUCT_SERVICE !== 'undefined') {
         await BR34_PRODUCT_SERVICE.fetchLiveStock();
         adminProductsCache = BR34_PRODUCT_SERVICE.getProducts();
         renderAdminProductsTable();
-        showToast("Đã đồng bộ tồn kho thời gian thực!", "success");
+        updateSyncBanner(BR34_PRODUCT_SERVICE.getCloudStatus(), true);
+        if (!quiet) {
+          showToast(`Đã đồng bộ ${adminProductsCache.length} sản phẩm thời gian thực từ Bot!`, "success");
+        }
       }
       if (icon) icon.classList.remove("animate-spin");
+    }
+
+    function exportPricingConfigFile() {
+      const payload = {
+        settings: getCurrentFormSettings(),
+        customPrices: adminCurrentCustomPrices,
+        updatedAt: new Date().toISOString()
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2) + "\n"], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "pricing-config.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Đã xuất file pricing-config.json!", "success");
     }
 
     document.addEventListener("DOMContentLoaded", () => {
