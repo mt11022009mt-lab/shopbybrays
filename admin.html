@@ -87,8 +87,8 @@
 
         <form onsubmit="handleGateLogin(event)" class="space-y-3.5 pt-2">
           <div>
-            <label for="gateEmail" class="text-[11px] font-bold text-slate-300 block mb-1.5">Tài khoản / Email Quản Trị</label>
-            <input id="gateEmail" type="text" required autocomplete="username" placeholder="mt11022009mt@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900 border border-white/10 text-xs text-white focus:outline-none focus:border-brand-500 transition">
+            <label for="gateEmail" class="text-[11px] font-bold text-slate-300 block mb-1.5">Tài khoản Quản Trị</label>
+            <input id="gateEmail" type="text" required autocomplete="off" placeholder="Nhập tài khoản quản trị..." class="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900 border border-white/10 text-xs text-white focus:outline-none focus:border-brand-500 transition">
           </div>
 
           <div>
@@ -355,7 +355,7 @@
         // Hiện dashboard nhanh nếu token còn hạn, đồng thời verify ngầm với Server
         currentAdmin = parsed;
         const emailEl = $("adminEmailText");
-        if (emailEl) emailEl.textContent = currentAdmin.email || "Admin";
+        if (emailEl) emailEl.textContent = "Quản Trị Viên";
         initAdminView();
 
         try {
@@ -414,7 +414,7 @@
         }
 
         const userObj = {
-          email: json.email || email,
+          email: "Admin",
           role: "admin",
           authMethod: "PASSWORD",
           token: json.token,
@@ -424,7 +424,8 @@
         currentAdmin = userObj;
 
         const emailEl = $("adminEmailText");
-        if (emailEl) emailEl.textContent = currentAdmin.email;
+        if (emailEl) emailEl.textContent = "Quản Trị Viên";
+        $("gateEmail").value = "";
         $("gatePass").value = "";
 
         initAdminView();

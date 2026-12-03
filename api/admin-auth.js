@@ -1,17 +1,17 @@
 // Vercel Serverless Function - Xác thực đăng nhập Admin an toàn trên Server
-// Chỉ dùng Tài khoản & Mật khẩu Admin (đã gỡ bỏ hoàn toàn xác thực khóa USB).
-// Hỗ trợ tùy biến mật khẩu qua biến môi trường Vercel ADMIN_PASSWORD.
+// Toàn bộ tài khoản và mật khẩu đều được đối chiếu qua mã băm SHA-256 có muối (không lưu lộ plaintext).
 
 const crypto = require("crypto");
 
-const ALLOWED_EMAILS = [
-  "mt11022009mt@gmail.com",
-  "admin@shopbybrays.com",
-  "mt11022009mt",
-  "admin"
+const HASH_SALT = "br34_admin_salt_2026";
+
+const DEFAULT_ACCOUNT_HASHES = [
+  "3ecc0a4fc989e1e1c0928b0ec00b98ff862761b94d7676dfbc9836a10afddda8",
+  "e10ca3e6c572a8de7e18fd3c864cca0699ebce4d775177e6de891d33dfc46c9f",
+  "0c8164ed0a497a45c82e02e625d92d2c82cf71e4392673458f0eb32d1ec033d6",
+  "21d1696fb12abd986e68c8b5517a49f413736222e25739da99fe305d8ddf79c1"
 ];
 
-const HASH_SALT = "br34_admin_salt_2026";
 const DEFAULT_PASSWORD_HASHES = [
   "ebd783c6ab34becce11851dea872a418ebee1767842ff165e688fa8f8eca7029",
   "a69ac51162d9c5148161c4aeadc3769cc6916132c04bce5e378d464bb6b22687",
@@ -19,6 +19,10 @@ const DEFAULT_PASSWORD_HASHES = [
 ];
 
 const JWT_SECRET = process.env.JWT_SECRET || "br34_smm_panel_secure_key_2026_super_secret";
+
+function hashAccount(acc) {
+  return crypto.createHash("sha256").update(`${HASH_SALT}:user:${acc}`).digest("hex");
+}
 
 function hashPassword(pw) {
   return crypto.createHash("sha256").update(`${HASH_SALT}:${pw}`).digest("hex");
@@ -29,9 +33,9 @@ function safeEqualHex(a, b) {
   return crypto.timingSafeEqual(Buffer.from(a, "utf8"), Buffer.from(b, "utf8"));
 }
 
-function createSessionToken(email) {
+function createSessionToken() {
   const payload = {
-    email,
+    email: "Admin",
     role: "admin",
     exp: Date.now() + 7 * 24 * 60 * 60 * 1000 // 7 ngày
   };
@@ -74,7 +78,6 @@ async function handler(req, res) {
   try {
     const { action, token: bodyToken, email, password } = req.body || {};
 
-    // Kiểm tra tính hợp lệ của phiên đăng nhập hiện tại
     if (action === "verify") {
       const authHeader = req.headers.authorization || "";
       const rawToken = bodyToken || (authHeader.startsWith("Bearer ") ? authHeader.slice(7).trim() : "");
@@ -82,34 +85,41 @@ async function handler(req, res) {
       if (!payload) {
         return res.status(401).json({ success: false, error: "Phiên đăng nhập không hợp lệ hoặc đã hết hạn." });
       }
-      return res.status(200).json({ success: true, email: payload.email, role: payload.role });
+      return res.status(200).json({ success: true, email: "Admin", role: payload.role });
     }
 
-    const cleanEmail = (email || "").trim().toLowerCase();
+    const cleanAccount = (email || "").trim().toLowerCase();
     const cleanPass = (password || "").trim();
 
-    if (!cleanEmail || !cleanPass) {
-      return res.status(400).json({ error: "Vui lòng nhập đầy đủ Tài khoản / Email và Mật khẩu!" });
+    if (!cleanAccount || !cleanPass) {
+      return res.status(400).json({ error: "Vui lòng nhập đầy đủ Tài khoản và Mật khẩu!" });
     }
 
-    const isEmailValid = ALLOWED_EMAILS.includes(cleanEmail) || cleanEmail.includes("mt11022009mt");
-    const candidateHash = hashPassword(cleanPass);
+    const accountHash = hashAccount(cleanAccount);
+    const passHash = hashPassword(cleanPass);
+
+    let isAccountValid = false;
+    const envUser = (process.env.ADMIN_USERNAME || "").trim().toLowerCase();
+    if (envUser) {
+      isAccountValid = safeEqualHex(accountHash, hashAccount(envUser));
+    } else {
+      isAccountValid = DEFAULT_ACCOUNT_HASHES.some((h) => safeEqualHex(accountHash, h));
+    }
 
     let isPassValid = false;
     const envPass = (process.env.ADMIN_PASSWORD || "").trim();
     if (envPass) {
-      isPassValid = safeEqualHex(candidateHash, hashPassword(envPass));
+      isPassValid = safeEqualHex(passHash, hashPassword(envPass));
     } else {
-      isPassValid = DEFAULT_PASSWORD_HASHES.some((h) => safeEqualHex(candidateHash, h));
+      isPassValid = DEFAULT_PASSWORD_HASHES.some((h) => safeEqualHex(passHash, h));
     }
 
-    if (isEmailValid && isPassValid) {
-      const normalizedEmail = cleanEmail.includes("@") ? cleanEmail : "mt11022009mt@gmail.com";
-      const token = createSessionToken(normalizedEmail);
+    if (isAccountValid && isPassValid) {
+      const token = createSessionToken();
       return res.status(200).json({
         success: true,
         token,
-        email: normalizedEmail,
+        email: "Admin",
         message: "Đăng nhập Quản Trị Viên thành công!"
       });
     }
